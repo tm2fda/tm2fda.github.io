@@ -1,0 +1,140 @@
+ID youtube,tag content,tag technology
+cbxFR0TZDVk,"Objetos, clase, atributos, métodos, constructor, POO",Processing
+gdZQ3pjCNjs,"POO, objetos, this.obj,",Processing
+AKGCrBErPvE,"POO, objetos, dist, mouseX, mouseY",Processing
+liKpXfGQK_c,"POO, objetos, arrayList, array",Processing
+sAcoNK0m67k,"PImage, Array",Processing
+QcRPd_isIak,"tint(), filter()",Processing
+YjPafS72-54,mask(),Processing
+qbxeluiu1Rw,"Mejorar calidad de imagen a través de figuras plenas usadas como máscara, mejorar el fondo",Processing
+ubaDrmaAbhE,"colorMode(), HSB",Processing
+M73ysKokn9U,"Selección de colores a partir de una imagen existente, image.get()",Processing
+b5GUEKMTGXc,"scale(), translate(), imageMode(), pushMatrix(), popMatrix(), radians(), rotate()",Processing
+bRmKcM_dRSs,Limitar dibujo de trazo dentro de una forma,Processing
+hnsfiy7ugB4,"PGraphics, map(), tint()",Processing 
+xIuD4Qd0Fjw,"PGraphics, mask()",Processing 
+h_77wKNIXIk,"Coordenadas cartesianas, coordenadas polares, radians",Processing 
+tf7cefxDptg,"Coordenadas cartesianas, coordenadas polares, map()",Processing 
+02n5qZWY-SA,"Coordenadas polares, cos(), sin()",Processing 
+Fg99BkuvURE,Coordenadas polares,Processing 
+1YQ4sgT8JrY,"Coordenadas polares, atan2(), dist()",Processing 
+beNDcinjL2c,"Caminantes, movimiento",Processing 
+W2BlKYCrJPA,"Caminantes, movimiento",Processing 
+cGaNyhb98OY,"Caminantes, color",Processing 
+dHCnLCmrMP0,"Caminantes, ArrayList",Processing 
+fBCN0v3yd8E,"Caminantes, límites, bordes",Processing 
+R8-F2s12bn4,"Caminantes, movimiento, mousePressed",Processing 
+KIgjD56_Plg,"Caminantes, color",Processing 
+uu65nNvbsmM,"Caminantes, movimiento",Processing 
+5C1DfIFBKgE,"Caminantes, movimiento",Processing 
+2AtGrqua_UU,"velocidad, dirección, GitHub, mouseX, mouseY",Processing
+lyZTVimVtM4,"Caminante, arrayList, radians, color, paleta, coordenadas polares, coordenadas cartesianas, espacio toroidal",Processing
+6pvKcHIKrVI,"Diagrama de estados, movimiento, radians, contador, equals()",Processing
+UvV6BwurEwU,"Diagrama de estados, millis(), long, radians",Processing
+BuoeWZ_qLy0,"Diagrama de estados, millis(), long, radians",Processing
+NsGQbTZFxlU,"Diagrama de estados, point()",Processing
+cc7aksfYdfw,"Diagramas de estados, arrayList",Processing
+CX1pAfmSrW4,Diagramas de estados,Processing
+fmbMu_DJ7kU,"Color, paletas",Processing
+phFf0MyFrZs,"Análisis de sonido, amplitud, pitch, interacción con la voz","Processing, pd, Pure Data, OSC"
+_0fYng73wcA,"Filtrado de señal, análisis de sonido",Processing
+g2Qd3wznZYk,"Filtrado de señal, mouseX, mouseY",Processing
+d5JifXT1shk,"Pure Data, pd, OSC",PureData
+ejmgxgAbq8c,"Pure Data, pd, OSC, gestor de señal, análisis de sonido, amplitud, pitch","Processing, Pure Data, pd, OSC"
+gdPMpYnmcnI,"Gestor de señal, análisis de sonido, amplitud, pitch, señal filtrada, señal normalizada","Processing, Pure Data, pd, OSC"
+Bhwmf2UTMt0,"Gestor de señal, análisis de sonido, señal derivada, amplitud, pitch","Processing, Pure Data, pd, OSC"
+embdCo10wmM,Protocolo OSC ,Processing
+Ibu5HU0XSbQ,"Coordenadas polares, Caminantes, Arraylist",Processing
+ukrirTb053A,"Objetos, ArrayList",Processing Java
+VKLn5N0VQbA,"Interacciónes con el mouse, dirección y velocidad",Processing Java
+sK70xEa4U7U,"Interacción con el mouse, caminantes",Processing 
+Lml_EO4Ye90,"Interacción con el mouse, giros",Processing
+ytod8dZgzdg,"Interacción con el mouse, giros, cambios de color, grillas",Processing
+-rf_HJlfz_U,"Interacción con el mouse, movimientos, velocidades y aceleración",Processing 
+BlUNc6LaTnw,"Interacción con el mouse, movimientos",Processing
+5VmApwGFijQ,"Módulos, PGraphics, libreria de video, mask",Processing
+_njQ79tWgu0,"Caminates, texture(), color, lerpColor(), textureMode()",Processing
+u379O_Qwl7g,"Ejemplos tp 1, interacción con la voz",
+4BhcVdMD9a0,"PureData, análisis de sonido, conexión OSC, pitch, amplitud","PureData, Processing, OSC, oscP5"
+Ty9Q8m2m_qc,Ejecutar sonidos cortos en Minim,"Processing, Minim"
+kTbctIrw4cE,Ejecutar sonidos largos en Minim,"Processing, Minim"
+hGniF6kmSBc,"Retroceder, pausar, delimitar el sonido","Processing, Minim"
+FBHcii5zn9c,Introducción diagrama de estados,Processing
+fe9j4zqMKjE,Contador en diagramas de estados,Processing 
+ZRgzvXz0ehs,Eventos con keyPressed en diagrama de estados,Processing
+wWo_aRLGrI8,Estados divididos en void keyPressed y void Draw,Processing
+QCDNVSY5b4w,Pasar de JPG a PNG,GIMP
+Oa_ESZ2ltZs,Introcucción autómatas celulares,
+Xuiaany3qIA,Programa base de autómatas celulares,Processing
+tR7WV5TTWNk,Celulas y promedio ,Processing
+2usBrkSLr08,Celulas y promedio 2,Processing
+Sje8DY8yX0Q,"Celulas, promedio y color",Processing
+wNPyCB1Ficc,"Celulas, color y delimitación de rangos",Processing
+LPFO9rJY6NA,Juego de la vida con autómatas celulares,Processing
+T8AtXYYkVT0,Variantes de juego de la vida,Processing
+8WG85EoBXK4,Animación y autómatas celulares,Processing
+Yiir4uMV0cQ,Ejemplos extra de autómatas celulares,Processing
+v1DXhR5btkU,Camaras en Processing,"Processing, OpenCV"
+x2sW7cGmE8M,"Camaras en Processing, Procesameinto de pixeles","Processing, OpenCV"
+y-SbKL0QU6s,Pixel más brillante en OpenCv,"Processing, OpenCv"
+12jWnOtQQ8k,Umbral de brillo en OpenCV ,"Processing, OpenCv"
+YLlychL6njk,Contornos en OpenCV,"Processing, OpenCv"
+EWXoyMNcCMs,Id en blobs/ identidad de objetos persistente en OpenCV,"Processing, OpenCv"
+b0DOOBhpH7c,Substracción de fondo,"Processing, OpenCv"
+FS-7T_Ydeqg,Optical Flow,"Processing, OpenCv"
+ltdxVgxTCeU,Detección de rostros,"Processing, OpenCv"
+FOEvjHd9ohg,Processing Física,Librería de Física de Processing
+4hjHLYvepVQ,Processing Física y ReacTiVision,"Librería de Física de Processing, ReacTiVision (TUIO)"
+2wSUnCV1yKs,Protocolo MIDI,"Processing, Ableton Live, loopMIDI"
+tzexW-caNlE,"Control de iluminación escénica, protocolo DMX","QLC+, Resolume Arena"
+Q0UxThlxemQ,Sensores con Arduino,"Arduino, Processing"
+FbjEBh3NCcw,LiveCoding,Hydra
+JbMRUhNq4-8,"Tecnología, Arte Contemporáneo, Ciencia",
+mO3jUU2PYvM,Clase introductoria,Unity
+nsbBBNgOlds,Introducción C++ y OpenFrameworks,"C++, VSCode, OpenFrameworks"
+79E2smziyGw,Mapping ,"Resolume, Processing, Spout, NDI"
+ig9TQ7K8HDo,Introducción a teóricos de computación grafica ,Processing
+AJ3j7cx0fL4,"Manejo de Millis, frameRate y timer",Processing
+AyABVTO7Csk,"Curvas bezier, bezier(), coordenadas polares, dist(), atan2(), cos(), sin()",Processing
+kStroeK8eJ4,"Curvas bezier, bezier(), ArrayList",Processing
+fBdOloForUI,"Curvas bezier, bezierPoint(), caminante",Processing
+cOURsvRIvSk,"Curvas bezier, caminante, beginShape(), endShape(), bezierVertex()",Processing
+SBnk1iHusmw,"blending modes, modos de fusión, compositing, blendMode(), blend(), pushMatrix(), popMatrix()",Processing
+9ElYI8B8J94,"Introducción al sonido, análisis de sonido, sonido y sus parámetros",
+faBHPKipLp0,"Números aleatorios, random()",Processing
+9wZvHaHncZM,"Números aleatorios, random(), probabilidades",Processing
+PglQG5WBKZ0,"Números aleatorios, random(), noise(), Perlin Noise, map()",Processing
+VB5GJVyD5q0,"Números aleatorios, Perlin Noise 2D",Processing
+9ctyrRIx7fQ,"Números aleatorios, random(), probabilidades",Processing
+FOO3DQZoiLM,"Color, Paletas, PImage",Processing
+tLJJ6WArJR8,"Color, selección de paletas",Processing
+3x-RqfmLWoU,"Color, capas",Processing
+dxp1P34CYp0,"Color, varias capas, selección por paleta",Processing
+bORihGn0otk,"Color, transiciones, cambio dinamico, tiempo",Processing
+2bih3z9JMyE,Machine Learning,"HansPose OSC, Face OSC, PoseOSC, Wekinator, Processing"
+3jhSOTpTPMM,Modelado 3D,Blender
+E_tfVEkbiiM,"Modelado 3D, bake de texturas",Blender 
+pkTDtfmQ6V0,"Modelado 3D, materiales, texturas",Blender
+u-TOBy4g-NU,"Modelado 3D, Mapa de UVs",Blender
+--l1LMNGdGk,"Modelado 3D, Mapa de UVs",Blender 
+4KkwpN5qsxA,"Modelado 3D, Sculpt, Scripting",Blender 
+zPyMYdZUoFM,"Retopología, Modelado 3D",Blender
+BUuIFBig4y4,"Modelado 3D, modificadores",Blender
+QxBKcbNX4ZM,"Visual Studio Code, Live Server, modelos 3D, Blender","Visual Studio Code, Blender"
+N6fEptzI8To,"Modelos 3D, Blender, Visual Studio Code, GitHub, GitHub Pages","Visual Studio Code, EVEN. GitHub"
+AZehzc4pbkk,"Modelado 3D, iluminación, Bake de luces, particulas básicas",Blender
+v4-ITSDLV2I,"Análisis de sonido y los parámetros del sonido (amplitud, pitch, gestor de señal)","Processing, libreria OSC de Processing"
+NCdkSHFdFWk,"Librería OSC, purr data, pure data, análisis de sonido, gestión de señal","Pure Data, Purr Data, Timbre ID"
+JAjuuBMTMwE,"Processing Física, Joints",Librería de Física de Processing
+QIZolUC_hNw,"Interfaces Naturales Gestuales, Métodos de detección de movimiento","Processing, PoseOSC, OpenCV, TSPS"
+of2nwEn0Qes,"Visión artificial, BMove, BFlow, BBlobTracker, BObjectTracker","BMove, BBlobTracker, BObjectTracker, BFlow, Processing"
+ed6NFmkNeQQ,"BMove, BObjectTracker, BBlobtracker, Bflow","Processing OSC (protocolo de comunicación)"
+WmTs3Oesed0,"Calibración camara/proyector, Fisica y captura de video",Processing
+RDYmW8ezKe4,"Código colaborativo, GitHub Pages, compartir código","Visual Studio Code, GIT, GitHub, GitHub Pages, Git Graph"
+H5EZX-eQ8B8,"Arreglos, funciones","javascript, VsCode"
+CDLvTyBDGG4,"Análisis de sonido, librería de sonido de P5js, gestor de señal del sonido","P5js, P5.sound"
+i4R06L5GsIo,"GitHub Pages, GitHub, repositorio","GitHub, GitHub Pages"
+0MMgLCr857w,"Análisis de sonido, librería de sonido de P5js, gestor de señal del sonido, diagrama de estados","P5js, P5.sound"
+8HJA3NS73eA,"Processing Física, propiedades de los objetos físicos, tipos de fuerza, joints",Librería de Física de Processing
+0aowvC5od3s,"Modelado 3D, texturas, mapa UVs, iluminación",Blender 
+Wz9Gb3vuVKo,"Realidad aumentada, ARFoundation, Unity, dispositivos móviles","Unity, ARFoundation"

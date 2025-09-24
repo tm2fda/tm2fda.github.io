@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos Cátedras Causa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="header-content">
+            <h1>Cátedras Causa</h1>
+            <p>| Facultad de Artes | UNLP 2025</p>
+        </div>
+        <div class="theme-switcher-container">
+            <label for="theme-toggle">Modo claro</label>
+            <input type="checkbox" id="theme-toggle" />
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <div class="main-content-area">
+        <!-- Filters Sidebar (Left Column) -->
+        <aside class="filters-sidebar">
+            <div class="filters">
+                <div class="search-clear-wrapper">
+                    <input type="text" id="quicksearch" placeholder="Buscar..." />
+                    <button id="clear-filters">Borrar filtros</button>
+                </div>
+                <div id="filter-groups">
+                    <div class="filter-group">
+                        <h3>Tecnología</h3>
+                        <div class="button-group" data-filter-group="technology">
+                            <button data-filter="*">All</button>
+                            <!-- Technology filters will be inserted here -->
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <h3>Contenido</h3>
+                        <div class="button-group" data-filter-group="content">
+                            <button data-filter="*">All</button>
+                            <!-- Content filters will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content: Video Grid (Right Column) -->
+        <main class="grid-scroll-container">
+            <div class="grid"></div>
+        </main>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p><span id="video-stats"></span></p>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
